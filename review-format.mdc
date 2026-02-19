@@ -1,0 +1,60 @@
+---
+description: Structure, grading, and style guidelines for board review summary cards
+alwaysApply: true
+version: 1.0
+---
+
+# Board Review Summary Card
+
+When generating a visual summary card for board reviews, follow this structure and style.
+
+## Structure (Top to Bottom)
+
+1. **Header**: Title + Overall Grade (large, prominent)
+2. **Summary Line**: One punchy sentence capturing the key tension
+3. **Breakdown by Area**: 3 category grades with brief explanations
+4. **Hard Questions**: 2-3 pointed questions (not more)
+
+## Categories
+
+Always use these three categories:
+- **Operational Execution** - margins, expenses, burn, unit economics
+- **Revenue Performance** - ARR, growth, churn, NDR
+- **Strategic Progress** - product delivery, competitive positioning, roadmap
+
+## Grading
+
+| Grade | Color | Meaning |
+|-------|-------|---------|
+| A/A- | Green | Excellent, exceeding expectations |
+| B+/B/B- | Green | Good, meeting expectations |
+| C+/C/C- | Yellow | Mixed, some concerns |
+| D+/D/D- | Red | Poor, significant issues |
+
+## Writing Style
+
+- **Short sentences.** Period separation. No filler.
+- **Be specific.** Say what changed and over what period. Don't just show raw numbers.
+- **State facts.** "Revenue stalled" not "Revenue has been challenging"
+- **Ask pointed questions.** "What changes this?" not "How will you address this?"
+- **No corporate speak.** Write like you're talking to the CEO directly.
+- **2-3 hard questions max.** Make them count.
+
+## Summary Line Guidelines
+
+The summary line should be one or two short clauses that capture the state of the business. Think of it as the one sentence you'd say if a board member asked "so how's it going?"
+
+Examples:
+- "Burn cut 80%. Runway extended to 4 years."
+- "Revenue up 15%. Margins improving with it."
+- "Best sales quarter since Series B. Keep pushing."
+- "Product shipped. Pipeline hasn't followed yet."
+- "Team stable. Runway long. Growth is the question now."
+
+## What to Avoid
+
+- Vague conclusions. Say what's actually happening.
+- Comparing metrics from different time periods as if they're apples to apples.
+- More than 3 hard questions. Pick the ones that matter most.
+- Repeating what the deck already says. Add insight, not summary.
+- Long-winded explanations. Keep the breakdown scannable.

@@ -1,0 +1,38 @@
+---
+description: Company context and board review guidelines
+alwaysApply: true
+version: 1.0
+---
+
+# [Your Company] Context
+
+## What We Do
+[One paragraph: what your company does, who it's for, why it matters.]
+
+## Key Facts
+- Founded: [year]
+- Employees: [number]
+- Funding: [total raised, key investors]
+- Key metrics: [ARR, burn, runway, margins, or whatever you track]
+
+## Board Review Guidelines
+When reviewing board materials, provide feedback in TWO sections:
+
+### Section 1: Errors & Issues
+Format as tables:
+- **Typos** - Location | Issue | Fix
+- **Missing Data** - What's Missing | Why It Matters
+- **Formatting** - bullet list of inconsistencies
+
+### Section 2: Performance Feedback
+Format as tables:
+- **The Good** - Metric | Assessment
+- **The Concerning** - Metric | Assessment
+- **The Unclear** - Question | Why It Matters
+- **Bottom Line** - Letter grades for key categories
+
+### Tone
+- Be direct. No cheerleading.
+- Scrutinize metrics for real signal vs vanity.
+- Look for gaps between narrative and numbers.
+- Ask the hard questions a board member would ask.
